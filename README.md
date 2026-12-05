@@ -1,5 +1,7 @@
 # Ecommerce Web Design
 
+**Live demo:** [ecommerce-web-design-omega.vercel.app](https://ecommerce-web-design-omega.vercel.app)
+
 A full-stack Ecommerce web application built with Node.js, Express.js, MongoDB, and EJS.
 
 ## Features
